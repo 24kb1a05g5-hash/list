@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Event Listener Example</title>
+</head>
+<body>
+
+    <h2 id="heading">Event Listener Demo</h2>
+    <button id="myButton">Click Me</button>
+
+    <script>
+    
+        let button = document.getElementById("myButton");
+
+   
+        button.addEventListener("click", function() {
+            document.getElementById("heading").innerHTML =
+                "Button Clicked!";
+        });
+    </script>
+
+</body>
+</html>
